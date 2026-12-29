@@ -1,0 +1,342 @@
+{
+    "time": "2026-12-29 13:08:36",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+    "content_length": "8557972",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Informatica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingles.pdf",
+            "full_path": "Ingles.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpB5FF.tmp",
+            "error": 0,
+            "size": 8557224
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "8557972",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---
+{
+    "time": "2026-12-29 13:08:39",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+    "content_length": "8557972",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Informatica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingles.pdf",
+            "full_path": "Ingles.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpC189.tmp",
+            "error": 0,
+            "size": 8557224
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "8557972",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---
+{
+    "time": "2026-12-29 13:08:39",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+    "content_length": "8557972",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Informatica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingles.pdf",
+            "full_path": "Ingles.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpC3AD.tmp",
+            "error": 0,
+            "size": 8557224
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "8557972",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---
+{
+    "time": "2026-12-29 13:08:39",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+    "content_length": "8557972",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Informatica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingles.pdf",
+            "full_path": "Ingles.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpC45A.tmp",
+            "error": 0,
+            "size": 8557224
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "8557972",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---
+{
+    "time": "2026-12-29 13:08:39",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+    "content_length": "8557972",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Informatica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingles.pdf",
+            "full_path": "Ingles.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpC4F7.tmp",
+            "error": 0,
+            "size": 8557224
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "8557972",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryiYz0gghaNkpIb9c8",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---
+{
+    "time": "2026-12-29 13:08:52",
+    "method": "POST",
+    "content_type": "multipart\/form-data; boundary=----WebKitFormBoundaryODNKSGbAHDLrYMNb",
+    "content_length": "7140480",
+    "post_keys": [
+        "csrf_token",
+        "tipo",
+        "clase_id",
+        "titulo",
+        "comentario"
+    ],
+    "post": {
+        "csrf_token": "ec21cf967bfad28a322246062b8450e604ecf2e6a61acd5ae182eacba8fb2ec5",
+        "tipo": "material",
+        "clase_id": "2",
+        "titulo": "Practica ",
+        "comentario": ""
+    },
+    "files_keys": [
+        "chunk"
+    ],
+    "files": {
+        "chunk": {
+            "name": "Ingless.pdf",
+            "full_path": "Ingless.pdf",
+            "type": "application\/pdf",
+            "tmp_name": "C:\\Users\\Usuario\\AppData\\Local\\Temp\\phpF2FE.tmp",
+            "error": 0,
+            "size": 7139734
+        }
+    },
+    "headers": {
+        "Host": "localhost",
+        "Connection": "keep-alive",
+        "Content-Length": "7140480",
+        "Cache-Control": "max-age=0",
+        "sec-ch-ua": "\"Brave\";v=\"159\", \"Not\/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "Upgrade-Insecure-Requests": "1",
+        "Content-Type": "multipart\/form-data; boundary=----WebKitFormBoundaryODNKSGbAHDLrYMNb",
+        "User-Agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "Origin": "http:\/\/localhost",
+        "Accept": "text\/html,application\/xhtml+xml,application\/xml;q=0.9,image\/jxl,image\/avif,image\/webp,image\/apng,*\/*;q=0.8",
+        "Sec-GPC": "1",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-User": "?1",
+        "Sec-Fetch-Dest": "document",
+        "Referer": "http:\/\/localhost\/drive_local\/profesor\/clase.php?clase_id=2",
+        "Accept-Encoding": "gzip, deflate, br, zstd",
+        "Accept-Language": "es-ES,es;q=0.6",
+        "Cookie": "edutec=u3sel4fphquh0giuvkc2ldlrgh; PHPSESSID=c6qus9oebdaap3c2o5j1ucdkl4"
+    }
+}
+---

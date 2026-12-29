@@ -1,0 +1,28 @@
+# Evitar ejecución directa de scripts en la carpeta de archivos subidos
+# Apache / Laragon
+
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# Desactivar handlers de ejecución de scripts
+<IfModule mod_mime.c>
+    RemoveHandler .php .phtml .php3 .php4 .php5 .php6 .php7 .php8 .phpt .cgi .pl .py .pyc .asp .aspx
+    RemoveType .php .phtml .php3 .php4 .php5 .php6 .php7 .php8 .phpt .cgi .pl .py .pyc .asp .aspx
+</IfModule>
+
+# Denegar acceso directo a scripts
+<FilesMatch "\.(php|phtml|php3|php4|php5|php6|php7|php8|phpt|cgi|pl|py|asp|aspx)$">
+    Require all denied
+</FilesMatch>
+
+# Opcional: deshabilitar ejecución de CGI
+Options -ExecCGI -Indexes

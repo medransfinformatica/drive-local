@@ -1,0 +1,310 @@
+/* =============================================================================
+   Drive Local Escolar - Módulo de Asistencia (estilos propios, namespaced)
+   No modifica los estilos existentes de styles.css.
+   ============================================================================= */
+
+.asistencia-card {
+  margin-top: 1.5rem;
+}
+
+/* Barra de fecha (profesor) */
+.asistencia-fecha-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+}
+
+.asistencia-fecha-grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+.asistencia-fecha-form label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.asistencia-fecha-form .form-control {
+  padding: 0.45rem 0.6rem;
+  font-size: 0.9rem;
+}
+
+.asistencia-ayuda {
+  font-size: 0.8rem;
+  color: var(--color-secondary);
+  margin: 0 0 0.75rem 0;
+}
+
+/* Tabla de asistencia */
+.asistencia-table td,
+.asistencia-table th {
+  vertical-align: middle;
+}
+
+.asistencia-num {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.asistencia-pct {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.asistencia-pct-ok {
+  color: #15803d;
+}
+
+.asistencia-pct-bad {
+  color: #b91c1c;
+}
+
+.asistencia-estudiante-nombre {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.asistencia-estudiante-email {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.asistencia-select {
+  min-width: 135px;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  background: #fff;
+  color: #1e293b;
+}
+
+.asistencia-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.15);
+}
+
+.asistencia-select.estado-presente {
+  border-color: #86efac;
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.asistencia-select.estado-ausente {
+  border-color: #fca5a5;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.asistencia-select.estado-tarde {
+  border-color: #fcd34d;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.asistencia-select.estado-justificada {
+  border-color: #93c5fd;
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.asistencia-obs {
+  min-width: 190px;
+  padding: 0.4rem 0.55rem;
+  font-size: 0.85rem;
+}
+
+.asistencia-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.asistencia-mensaje {
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.asistencia-mensaje.success {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #166534;
+}
+
+.asistencia-mensaje.error {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
+
+.asistencia-mensaje.info {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}
+
+/* Tarjetas de resumen (estudiante) */
+.asistencia-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.asistencia-stat {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #cbd5e1;
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.asistencia-stat .valor {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1e293b;
+}
+
+.asistencia-stat .etiqueta {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+
+.asistencia-stat.asistencia {
+  border-left-color: #16a34a;
+}
+
+.asistencia-stat.asistencia .valor {
+  color: #15803d;
+}
+
+.asistencia-stat.inasistencia {
+  border-left-color: #dc2626;
+}
+
+.asistencia-stat.inasistencia .valor {
+  color: #b91c1c;
+}
+
+.asistencia-stat.presente {
+  border-left-color: #16a34a;
+}
+
+.asistencia-stat.tarde {
+  border-left-color: #d97706;
+}
+
+.asistencia-stat.tarde .valor {
+  color: #92400e;
+}
+
+.asistencia-stat.justificada {
+  border-left-color: #2563eb;
+}
+
+.asistencia-stat.justificada .valor {
+  color: #1e40af;
+}
+
+.asistencia-stat.ausente {
+  border-left-color: #dc2626;
+}
+
+.asistencia-stat.ausente .valor {
+  color: #b91c1c;
+}
+
+/* Badges de estado */
+.asistencia-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.asistencia-badge.presente {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.asistencia-badge.ausente {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.asistencia-badge.tarde {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.asistencia-badge.justificada {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.asistencia-aviso {
+  padding: 0.9rem 1rem;
+  border-radius: 0.5rem;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  font-size: 0.9rem;
+}
+
+.asistencia-obs-texto {
+  font-size: 0.85rem;
+  color: #475569;
+  max-width: 280px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.asistencia-fecha-celda {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 768px) {
+  .asistencia-fecha-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .asistencia-fecha-form .btn {
+    width: 100%;
+  }
+
+  .asistencia-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .asistencia-acciones .btn {
+    width: 100%;
+  }
+}
